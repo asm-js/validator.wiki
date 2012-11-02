@@ -7,7 +7,7 @@ This is the type [poset](http://en.wikipedia.org/wiki/Partially_ordered_set) for
 The white boxes are types that can be exposed to external JavaScript; the gray boxes are types whose values cannot escape asm.js. The important properties of the gray types are:
 
   * their behavior is still completely correct when interpreted as regular JS
-  * they can be given a representation that loses information that would be needed for ordinary JS
+  * they can be given an internal representation in an optimizing JS engine that loses information that would be needed for general JS
 
 ### The `boolish` type
 
