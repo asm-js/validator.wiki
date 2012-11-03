@@ -2,7 +2,7 @@
 
 This is the type [poset](http://en.wikipedia.org/wiki/Partially_ordered_set) for asm.js:
 
-![lattice](https://raw.github.com/dherman/asm.js/master/tex/type-lattice.png)
+![lattice](https://raw.github.com/dherman/asm.js/master/tex/subtypes.png)
 
 The white boxes are types that can be exposed to external JavaScript; the gray boxes are types whose values cannot escape asm.js. The important properties of the gray types are:
 
