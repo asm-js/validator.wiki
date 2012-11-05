@@ -13,6 +13,6 @@ The white boxes are types that can be exposed to external JavaScript; the gray b
 
 The `boolish` type elides the difference between what would ordinarily be JavaScript booleans and JavaScript numbers. Because these values are only observed in conditionals, their behavior is consistent with JavaScript (0 is treated as false, everything else as true). But we can implement them uniformly as integers internally, regardless of which JS type they actually represent. As a result they cannot be allowed to escape, because they have lost the information of which JS type they really are.
 
-### The `bits32` type
+### The `int` type
 
-This type represents a 32-bit integer whose sign is irrelevant and unknown. For asm.js internally, we don't track the sign of variables, parameters, or function results. Signs only show up on the types of particular arithmetic operations. The type of an integer of unknown sign is `bits32`. This type can't be exposed directly to JS, because JS distinguishes signed and unsigned values.
+This type represents a 32-bit integer whose sign is irrelevant and unknown. For asm.js internally, we don't track the sign of variables, parameters, or function results. Signs only show up on the types of particular arithmetic operations. The `int` type can't be exposed directly to JS, because JS distinguishes signed and unsigned values.
