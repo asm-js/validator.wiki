@@ -16,3 +16,7 @@ The `boolish` type elides the difference between what would ordinarily be JavaSc
 ### The `int` type
 
 This type represents a 32-bit integer whose sign is irrelevant and unknown. For asm.js internally, we don't track the sign of variables, parameters, or function results. Signs only show up on the types of particular arithmetic operations. The `int` type can't be exposed directly to JS, because JS distinguishes signed and unsigned values.
+
+### The `intish` type
+
+This type represents the results of an integer operation that, in the JS semantics, can result in a non-integer (such as overflow on `+` or `*`, or floating-point results of `/`), but that results in the expected result of the integer operation when coerced via ToInt32 or ToUint32. This allows us to provide compositional type rules that deal separately with the integer operations (e.g., `+`) and their subsequent coercions (e.g., `|0`).
