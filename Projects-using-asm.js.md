@@ -8,6 +8,7 @@
 
 * [Brainfuck](https://github.com/olahol/bf2asmjs)
 * [Dao](http://daovm.net/demo.html)
+* [Haxe](https://github.com/TopHattedCoder/llhx)
 * [Lua](https://github.com/kripken/lua.vm.js)
 
 ### Tools:
@@ -15,4 +16,7 @@
 * [ammo.js (Bullet port)](https://github.com/kripken/ammo.js)
 * [box2d.js (Box2D port)](https://github.com/kripken/box2d.js)
 * [four.js (Three.js port)](https://github.com/pnispel/Four.js)
+* [mat-asm.js (linear algebra)](https://github.com/ruediger/mat-asm.js)
+* [shasm.js (SHA256 port)](https://github.com/judofyr/shasm.js)
+* [WebRAW (libRAW port)](http://people.mozilla.com/~vladimir/demos/webraw/)
 * [zee.js (zlib port)](https://github.com/kripken/zee.js)
