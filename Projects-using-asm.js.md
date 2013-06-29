@@ -3,6 +3,7 @@
 * [BananaBread](https://github.com/kripken/BananaBread/)
 * [Epic Citadel](http://www.unrealengine.com/html5/)
 * [ScrummVM](http://clb.demon.fi/html5scummvm/)
+* [Space Chore](https://github.com/fhd/space-chore)
 
 ### Programming languages:
 
@@ -10,6 +11,7 @@
 * [Dao](http://daovm.net/demo.html)
 * [Haxe](https://github.com/TopHattedCoder/llhx)
 * [Lua](https://github.com/kripken/lua.vm.js)
+* [Ruby](https://github.com/xxuejie/webruby)
 
 ### Tools:
 
@@ -18,5 +20,7 @@
 * [four.js (Three.js port)](https://github.com/pnispel/Four.js)
 * [mat-asm.js (linear algebra)](https://github.com/ruediger/mat-asm.js)
 * [shasm.js (SHA256 port)](https://github.com/judofyr/shasm.js)
+* [WebCL](https://github.com/wolfviking0/webcl-emscripten/)
 * [WebRAW (libRAW port)](http://people.mozilla.com/~vladimir/demos/webraw/)
+* [viz.js (Graphviz port)](https://github.com/mdaines/viz.js/)
 * [zee.js (zlib port)](https://github.com/kripken/zee.js)
