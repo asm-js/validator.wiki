@@ -24,4 +24,4 @@
 * [WebRAW (libRAW port)](http://people.mozilla.com/~vladimir/demos/webraw/)
 * [viz.js (Graphviz port)](https://github.com/mdaines/viz.js/)
 * [zee.js (zlib port)](https://github.com/kripken/zee.js)
-* [ASM Lint for CodeMirror](https://github.com/brettz9/CodeMirror-1/tree/webappfind/addon/lint) ([online demo](http://brett-zamir.me/webappfind/demos/asm.html)) - also utilized by [WebAppFind](https://github.com/brettz9/webappfind) for opening local asm.js files into a demo web app with ASM linting and optionally saving back to disk.
+* [ASM.js Lint for CodeMirror](https://github.com/brettz9/asm.js-lint) ([online demo](http://brett-zamir.me/webappfind/demos/asm.html)) ([npm](https://www.npmjs.org/package/asm.js-lint)) - also utilized by [WebAppFind](https://github.com/brettz9/webappfind) for opening local asm.js files into a demo web app with ASM linting and optionally saving back to disk.
