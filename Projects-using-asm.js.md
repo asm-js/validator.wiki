@@ -13,6 +13,10 @@
 * [Lua](https://github.com/kripken/lua.vm.js)
 * [Ruby](https://github.com/xxuejie/webruby)
 
+### Emulators:
+
+* [jor1k] (http://s-macke.github.io/jor1k/) -  OpenRISC OR1K Javascript Emulator Running Linux
+
 ### Tools:
 
 * [ammo.js (Bullet port)](https://github.com/kripken/ammo.js)
