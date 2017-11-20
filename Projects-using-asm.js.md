@@ -31,4 +31,4 @@
 * [ASM.js Lint for CodeMirror](https://github.com/brettz9/asm.js-lint) ([online demo](http://brett-zamir.me/webappfind/demos/asm.html) or [deliberately failing](http://brett-zamir.me/demos/asmjs-demo.html)) ([npm](https://www.npmjs.org/package/asm.js-lint)) - also utilized by [WebAppFind](https://github.com/brettz9/webappfind) for opening local asm.js files into a demo web app with ASM linting and optionally saving back to disk.
 
 ### Other:
-* [Web Audio Modules (DAW style audio plug-ins for the Web)(http://www.webaudiomodules.org/wamsynths/)]
+* [Web Audio Modules (DAW style audio plug-ins for the Web)](http://www.webaudiomodules.org/wamsynths/)
