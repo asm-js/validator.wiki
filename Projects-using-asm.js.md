@@ -15,7 +15,7 @@
 
 ### Emulators:
 
-* [jor1k] (http://s-macke.github.io/jor1k/) -  OpenRISC OR1K Javascript Emulator Running Linux
+* [jor1k](http://s-macke.github.io/jor1k/) -  OpenRISC OR1K Javascript Emulator Running Linux
 
 ### Tools:
 
